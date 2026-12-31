@@ -13,4 +13,4 @@
 
 ## Weather
 
-[Local Weather Dashboard](https://github.com/sgorman71/weather-dashboard) brings forecasts, radar, moon phases and local tide estimates into one view.
+- [Local Weather Dashboard](https://github.com/sgorman71/weather-dashboard) brings forecasts, radar, moon phases and local tide estimates into one view.
